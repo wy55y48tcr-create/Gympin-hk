@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="zh-Hant-HK">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GymPin HK｜香港代理｜突破器械重量限制</title>
+  <meta name="description" content="GymPin HK 香港代理。Full Stack 唔夠重？Gym Pin 幫插針器械額外加重，適合 Hammer Strength、Panatta 及多款健身器械。">
+  <meta property="og:title" content="GymPin HK｜香港代理">
+  <meta property="og:description" content="Full Stack 唔夠重？Gym Pin 幫你喺插針機額外加重。">
+  <meta property="og:type" content="website">
+  <style>
+    :root {
+      --bg:#070707;
+      --panel:#111;
+      --text:#f4f4f4;
+      --muted:#b8b8b8;
+      --line:#2a2a2a;
+      --gold:#c9a45c;
+    }
+    * { box-sizing:border-box; }
+    body {
+      margin:0;
+      font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans HK","Noto Sans TC",Arial,sans-serif;
+      background:
+        radial-gradient(circle at 20% 10%, rgba(201,164,92,.18), transparent 25%),
+        radial-gradient(circle at 80% 0%, rgba(255,255,255,.08), transparent 20%),
+        linear-gradient(180deg,#060606 0%,#0d0d0d 55%,#050505 100%);
+      color:var(--text);
+      line-height:1.55;
+    }
+    a { color:inherit; text-decoration:none; }
+    .wrap { width:min(1120px,92vw); margin:auto; }
+    header {
+      position:sticky; top:0; z-index:20;
+      background:rgba(7,7,7,.82);
+      backdrop-filter: blur(14px);
+      border-bottom:1px solid var(--line);
+    }
+    .nav { display:flex; justify-content:space-between; align-items:center; padding:16px 0; }
+    .brand { font-weight:900; letter-spacing:.5px; }
+    .brand span { color:var(--gold); }
+    .navlinks { display:flex; gap:18px; color:var(--muted); font-size:14px; }
+    .hero {
+      padding:78px 0 58px;
+      display:grid;
+      grid-template-columns:1.08fr .92fr;
+      gap:38px;
+      align-items:center;
+    }
+    .eyebrow {
+      color:var(--gold);
+      text-transform:uppercase;
+      font-size:13px;
+      letter-spacing:1.8px;
+      font-weight:800;
+      margin-bottom:14px;
+    }
+    h1 {
+      font-size: clamp(42px,7vw,82px);
+      line-height:.96;
+      margin:0 0 22px;
+      letter-spacing:-2.6px;
+    }
+    .lead {
+      font-size: clamp(17px,2.1vw,22px);
+      color:#d7d7d7;
+      max-width:680px;
+      margin-bottom:26px;
+    }
+    .hero-actions { display:flex; flex-wrap:wrap; gap:12px; margin:24px 0 18px; }
+    .btn {
+      display:inline-flex; align-items:center; justify-content:center;
+      padding:14px 18px;
+      border-radius:999px;
+      font-weight:900;
+      border:1px solid #eee;
+      background:#f5f5f5;
+      color:#090909;
+      box-shadow:0 14px 36px rgba(0,0,0,.35);
+    }
+    .btn.ghost { background:transparent; color:var(--text); border-color:#555; box-shadow:none; }
+    .btn.small { padding:10px 13px; font-size:14px; margin-top:12px; }
+    .hero-card {
+      border:1px solid var(--line);
+      background:
+        linear-gradient(140deg,rgba(255,255,255,.08),rgba(255,255,255,.02)),
+        repeating-linear-gradient(45deg,rgba(255,255,255,.025) 0,rgba(255,255,255,.025) 1px,transparent 1px,transparent 9px);
+      border-radius:28px;
+      padding:28px;
+      min-height:390px;
+      position:relative;
+      overflow:hidden;
+    }
+    .pin-visual {
+      position:absolute; inset:0;
+      background:
+        radial-gradient(circle at 50% 40%, rgba(255,255,255,.18), transparent 22%),
+        linear-gradient(90deg, transparent 0 18%, rgba(255,255,255,.09) 18% 22%, transparent 22% 100%);
+      opacity:.8;
+    }
+    .metal {
+      position:absolute; left:50%; top:50%;
+      width:72%; height:62px; transform:translate(-50%,-50%) rotate(-18deg);
+      border-radius:999px;
+      background:linear-gradient(90deg,#343434,#e8e8e8,#747474,#161616);
+      box-shadow:0 20px 60px rgba(0,0,0,.65), inset 0 2px 10px rgba(255,255,255,.45);
+    }
+    .plate {
+      position:absolute; border-radius:50%; border:10px solid #282828;
+      background:radial-gradient(circle,#181818 0 34%,#050505 35% 100%);
+      box-shadow:0 18px 45px rgba(0,0,0,.7);
+    }
+    .p1 { width:170px; height:170px; right:18%; top:28%; }
+    .p2 { width:120px; height:120px; right:10%; top:52%; }
+    .hero-badge {
+      position:absolute; left:24px; bottom:24px;
+      background:rgba(0,0,0,.52);
+      border:1px solid #3d3d3d;
+      border-radius:18px;
+      padding:16px;
+      width:calc(100% - 48px);
+    }
+    .hero-badge strong { display:block; font-size:20px; }
+    .hero-badge span { color:var(--muted); font-size:14px; }
+    section { padding:54px 0; border-top:1px solid rgba(255,255,255,.08); }
+    h2 { font-size: clamp(28px,4vw,46px); margin:0 0 14px; letter-spacing:-1px; }
+    .section-lead { color:var(--muted); max-width:760px; margin:0 0 28px; }
+    .grid { display:grid; gap:16px; }
+    .grid.three { grid-template-columns:repeat(3,1fr); }
+    .grid.products { grid-template-columns:repeat(3,1fr); }
+    .card {
+      border:1px solid var(--line);
+      background:linear-gradient(180deg,var(--panel),#0b0b0b);
+      border-radius:22px;
+      padding:22px;
+    }
+    .card h3 { margin:0 0 8px; font-size:20px; }
+    .card p { color:var(--muted); margin:0; }
+    .tag {
+      display:inline-flex;
+      color:#070707;
+      background:var(--gold);
+      border-radius:999px;
+      padding:4px 10px;
+      font-size:12px;
+      font-weight:900;
+      margin-bottom:12px;
+    }
+    .price { font-size:28px; font-weight:900; margin-top:16px; }
+    .compare {
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:18px;
+    }
+    .spec {
+      display:flex; justify-content:space-between; gap:14px;
+      padding:14px 0; border-bottom:1px solid var(--line);
+    }
+    .spec span:first-child { color:var(--muted); }
+    .warning {
+      border:1px solid rgba(255,77,77,.35);
+      background:rgba(255,77,77,.08);
+      border-radius:20px;
+      padding:18px;
+      color:#ffd2d2;
+      margin-top:20px;
+    }
+    .faq details {
+      border:1px solid var(--line);
+      border-radius:18px;
+      padding:16px 18px;
+      background:var(--panel);
+    }
+    .faq details + details { margin-top:12px; }
+    .faq summary { cursor:pointer; font-weight:800; }
+    .faq p { color:var(--muted); margin:10px 0 0; }
+    footer { padding:34px 0; color:var(--muted); border-top:1px solid var(--line); }
+    .floating {
+      position:fixed; right:18px; bottom:18px; z-index:50;
+    }
+    .floating .btn { background:#25D366; border-color:#25D366; color:#06140a; }
+    @media (max-width:860px) {
+      .hero { grid-template-columns:1fr; padding-top:48px; }
+      .grid.three, .grid.products, .compare { grid-template-columns:1fr; }
+      .navlinks { display:none; }
+      .hero-card { min-height:310px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <div class="brand">GymPin <span>HK</span></div>
+      <nav class="navlinks">
+        <a href="#what">用途</a>
+        <a href="#products">價錢</a>
+        <a href="#size">規格</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="wrap hero">
+      <div>
+        <div class="eyebrow">Hong Kong Agent · Gym Equipment Upgrade</div>
+        <h1>Full Stack<br>唔夠重？</h1>
+        <p class="lead">Gym Pin 幫你喺插針機 / 器械訓練額外加重，突破器械原本重量限制，繼續 Progressive Overload。</p>
+        <div class="hero-actions">
+          <a class="btn" href="https://wa.me/85262117882?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E6%9F%A5%E8%A9%A2/%E8%A8%82%E8%B3%BC%20Gym%20Pin%20%E7%94%A2%E5%93%81%E3%80%82%E8%AB%8B%E5%95%8F%E7%8F%BE%E8%B2%A8%E5%90%8C%E5%8F%96%E8%B2%A8/%E5%AF%84%E8%B2%A8%E5%AE%89%E6%8E%92%EF%BC%9F" target="_blank" rel="noopener">WhatsApp 訂購 / 查詢</a>
+          <a class="btn ghost" href="#products">查看價錢</a>
+        </div>
+        <p class="section-lead">適合 Hammer Strength、Panatta 及多款商用健身器械。購買前建議先確認器械插孔尺寸。</p>
+      </div>
+      <div class="hero-card" aria-label="Gym Pin visual">
+        <div class="pin-visual"></div>
+        <div class="plate p1"></div>
+        <div class="plate p2"></div>
+        <div class="metal"></div>
+        <div class="hero-badge">
+          <strong>GymPin HK｜香港代理</strong>
+          <span>8mm / 10mm / KingPin / MiniPin / Olympic Machine Extenders</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="what">
+      <div class="wrap">
+        <h2>Gym Pin 係咩？</h2>
+        <p class="section-lead">當你已經做到器械 Full Stack，但重量仍然唔夠，Gym Pin 可以俾你額外掛槓片，令機械訓練繼續加重。</p>
+        <div class="grid three">
+          <div class="card">
+            <h3>01｜額外加重</h3>
+            <p>用於插針式或指定機械器械，配合槓片增加阻力。</p>
+          </div>
+          <div class="card">
+            <h3>02｜突破平台期</h3>
+            <p>Full Stack 後仍然可以 Progressive Overload，適合力量較高訓練者。</p>
+          </div>
+          <div class="card">
+            <h3>03｜多器械適用</h3>
+            <p>8mm / 10mm / 37mm 不同規格，對應不同品牌及機械設計。</p>
+          </div>
+        </div>
+        <div class="warning"><strong>安全提醒：</strong>使用前請確認器械可承受額外重量，並獲場地同意。請勿超出器械安全負重。</div>
+      </div>
+    </section>
+
+    <section id="products">
+      <div class="wrap">
+        <h2>產品價錢</h2>
+        <p class="section-lead">價錢表 10/08/2025 更新。現貨及預訂情況請 WhatsApp 查詢。</p>
+        <div class="grid products">
+          
+    <article class="card product">
+      <div class="tag">8mm</div>
+      <h3>The Original 2.0 GymPin - 8mm</h3>
+      <p>適合 Panatta / 部分 8mm 插針器械</p>
+      <div class="price">HKD $498</div>
+      <a class="btn small" href="https://wa.me/85262117882?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E6%9F%A5%E8%A9%A2/%E8%A8%82%E8%B3%BC%20The%20Original%202.0%20GymPin%20-%208mm%E3%80%82%E8%AB%8B%E5%95%8F%E7%8F%BE%E8%B2%A8%E5%90%8C%E5%8F%96%E8%B2%A8/%E5%AF%84%E8%B2%A8%E5%AE%89%E6%8E%92%EF%BC%9F" target="_blank" rel="noopener">WhatsApp 查詢</a>
+    </article>
+    
+
+    <article class="card product">
+      <div class="tag">10mm</div>
+      <h3>The Original 2.0 GymPin - 10mm</h3>
+      <p>適合 Hammer Strength / 多數 10mm 插針器械</p>
+      <div class="price">HKD $498</div>
+      <a class="btn small" href="https://wa.me/85262117882?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E6%9F%A5%E8%A9%A2/%E8%A8%82%E8%B3%BC%20The%20Original%202.0%20GymPin%20-%2010mm%E3%80%82%E8%AB%8B%E5%95%8F%E7%8F%BE%E8%B2%A8%E5%90%8C%E5%8F%96%E8%B2%A8/%E5%AF%84%E8%B2%A8%E5%AE%89%E6%8E%92%EF%BC%9F" target="_blank" rel="noopener">WhatsApp 查詢</a>
+    </article>
+    
+
+    <article class="card product">
+      <div class="tag">10mm</div>
+      <h3>The KingPin - 10mm</h3>
+      <p>更高強度加重選擇，適合重訓使用者</p>
+      <div class="price">HKD $598</div>
+      <a class="btn small" href="https://wa.me/85262117882?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E6%9F%A5%E8%A9%A2/%E8%A8%82%E8%B3%BC%20The%20KingPin%20-%2010mm%E3%80%82%E8%AB%8B%E5%95%8F%E7%8F%BE%E8%B2%A8%E5%90%8C%E5%8F%96%E8%B2%A8/%E5%AF%84%E8%B2%A8%E5%AE%89%E6%8E%92%EF%BC%9F" target="_blank" rel="noopener">WhatsApp 查詢</a>
+    </article>
+    
+
+    <article class="card product">
+      <div class="tag">8mm</div>
+      <h3>The MiniPin - 8mm</h3>
+      <p>較短身，適合部分空間較窄器械</p>
+      <div class="price">HKD $478</div>
+      <a class="btn small" href="https://wa.me/85262117882?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E6%9F%A5%E8%A9%A2/%E8%A8%82%E8%B3%BC%20The%20MiniPin%20-%208mm%E3%80%82%E8%AB%8B%E5%95%8F%E7%8F%BE%E8%B2%A8%E5%90%8C%E5%8F%96%E8%B2%A8/%E5%AF%84%E8%B2%A8%E5%AE%89%E6%8E%92%EF%BC%9F" target="_blank" rel="noopener">WhatsApp 查詢</a>
+    </article>
+    
+
+    <article class="card product">
+      <div class="tag">37mm</div>
+      <h3>The Olympic Machine Extenders - 37mm</h3>
+      <p>適合 Olympic 機械延伸加重</p>
+      <div class="price">HKD $598</div>
+      <a class="btn small" href="https://wa.me/85262117882?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E6%9F%A5%E8%A9%A2/%E8%A8%82%E8%B3%BC%20The%20Olympic%20Machine%20Extenders%20-%2037mm%E3%80%82%E8%AB%8B%E5%95%8F%E7%8F%BE%E8%B2%A8%E5%90%8C%E5%8F%96%E8%B2%A8/%E5%AF%84%E8%B2%A8%E5%AE%89%E6%8E%92%EF%BC%9F" target="_blank" rel="noopener">WhatsApp 查詢</a>
+    </article>
+    
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <h2>套裝優惠</h2>
+        <div class="grid three">
+          
+    <article class="card bundle">
+      <h3>兩支 The Original 2.0 GymPin - 8mm/10mm（自由組合）</h3>
+      <div class="price">HKD $900</div>
+      <a class="btn small" href="https://wa.me/85262117882?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E6%9F%A5%E8%A9%A2/%E8%A8%82%E8%B3%BC%20%E5%85%A9%E6%94%AF%20The%20Original%202.0%20GymPin%20-%208mm/10mm%EF%BC%88%E8%87%AA%E7%94%B1%E7%B5%84%E5%90%88%EF%BC%89%E3%80%82%E8%AB%8B%E5%95%8F%E7%8F%BE%E8%B2%A8%E5%90%8C%E5%8F%96%E8%B2%A8/%E5%AF%84%E8%B2%A8%E5%AE%89%E6%8E%92%EF%BC%9F" target="_blank" rel="noopener">WhatsApp 查詢</a>
+    </article>
+    
+
+    <article class="card bundle">
+      <h3>兩支 The MiniPin - 8mm</h3>
+      <div class="price">HKD $850</div>
+      <a class="btn small" href="https://wa.me/85262117882?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E6%9F%A5%E8%A9%A2/%E8%A8%82%E8%B3%BC%20%E5%85%A9%E6%94%AF%20The%20MiniPin%20-%208mm%E3%80%82%E8%AB%8B%E5%95%8F%E7%8F%BE%E8%B2%A8%E5%90%8C%E5%8F%96%E8%B2%A8/%E5%AF%84%E8%B2%A8%E5%AE%89%E6%8E%92%EF%BC%9F" target="_blank" rel="noopener">WhatsApp 查詢</a>
+    </article>
+    
+
+    <article class="card bundle">
+      <h3>兩支 Olympic Machine Extenders - 37mm</h3>
+      <div class="price">HKD $990</div>
+      <a class="btn small" href="https://wa.me/85262117882?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E6%9F%A5%E8%A9%A2/%E8%A8%82%E8%B3%BC%20%E5%85%A9%E6%94%AF%20Olympic%20Machine%20Extenders%20-%2037mm%E3%80%82%E8%AB%8B%E5%95%8F%E7%8F%BE%E8%B2%A8%E5%90%8C%E5%8F%96%E8%B2%A8/%E5%AF%84%E8%B2%A8%E5%AE%89%E6%8E%92%EF%BC%9F" target="_blank" rel="noopener">WhatsApp 查詢</a>
+    </article>
+    
+        </div>
+      </div>
+    </section>
+
+    <section id="size">
+      <div class="wrap">
+        <h2>8mm / 10mm 點揀？</h2>
+        <p class="section-lead">不同器械插孔尺寸不同，買之前最好影低原本 pin 或量度直徑。</p>
+        <div class="compare">
+          <div class="card">
+            <div class="tag">8mm</div>
+            <h3>適合 Panatta / 部分插針器械</h3>
+            <div class="spec"><span>常見用途</span><strong>較細插孔器械</strong></div>
+            <div class="spec"><span>建議</span><strong>先確認尺寸</strong></div>
+            <div class="spec"><span>產品</span><strong>Original 8mm / MiniPin 8mm</strong></div>
+          </div>
+          <div class="card">
+            <div class="tag">10mm</div>
+            <h3>適合 Hammer Strength / 多數商用器械</h3>
+            <div class="spec"><span>常見用途</span><strong>Hammer 系列常見</strong></div>
+            <div class="spec"><span>建議</span><strong>Full Stack 加重</strong></div>
+            <div class="spec"><span>產品</span><strong>Original 10mm / KingPin 10mm</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="order">
+      <div class="wrap">
+        <h2>點樣落單？</h2>
+        <div class="grid three">
+          <div class="card">
+            <h3>Step 1</h3>
+            <p>影低你想用嘅器械 / 原本插針尺寸。</p>
+          </div>
+          <div class="card">
+            <h3>Step 2</h3>
+            <p>WhatsApp 查詢 8mm / 10mm / 37mm 邊款啱用。</p>
+          </div>
+          <div class="card">
+            <h3>Step 3</h3>
+            <p>確認現貨、付款及交收 / 寄貨安排。</p>
+          </div>
+        </div>
+        <div class="hero-actions">
+          <a class="btn" href="https://wa.me/85262117882?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E6%9F%A5%E8%A9%A2/%E8%A8%82%E8%B3%BC%20Gym%20Pin%20%E8%90%BD%E5%96%AE%E3%80%82%E8%AB%8B%E5%95%8F%E7%8F%BE%E8%B2%A8%E5%90%8C%E5%8F%96%E8%B2%A8/%E5%AF%84%E8%B2%A8%E5%AE%89%E6%8E%92%EF%BC%9F" target="_blank" rel="noopener">WhatsApp 立即查詢</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="wrap faq">
+        <h2>FAQ</h2>
+        <details>
+          <summary>Hammer Strength 應該用 8mm 定 10mm？</summary>
+          <p>一般 Hammer Strength 常見係 10mm，但不同型號可能有差異，建議購買前先確認器械插孔尺寸。</p>
+        </details>
+        <details>
+          <summary>Panatta 應該用邊款？</summary>
+          <p>Panatta 常見會用 8mm，但仍然建議先量度原本 pin 直徑或影相查詢。</p>
+        </details>
+        <details>
+          <summary>係咪所有 gym 都可以用？</summary>
+          <p>不是。使用前請先確認場地規則，並確保器械能安全承受額外重量。</p>
+        </details>
+        <details>
+          <summary>可以寄香港嗎？</summary>
+          <p>可以安排香港本地交收或寄送，實際安排請 WhatsApp 查詢。</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <strong>GymPin HK｜香港代理</strong>
+      <p>WhatsApp: +852 6211 7882 ｜ Instagram / DM 查詢</p>
+      <p>本網站為產品介紹及查詢頁。所有訓練器械請按場地規定及安全指引使用。</p>
+    </div>
+  </footer>
+
+  <div class="floating">
+    <a class="btn" href="https://wa.me/85262117882?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E6%9F%A5%E8%A9%A2/%E8%A8%82%E8%B3%BC%20Gym%20Pin%20%E7%94%A2%E5%93%81%E3%80%82%E8%AB%8B%E5%95%8F%E7%8F%BE%E8%B2%A8%E5%90%8C%E5%8F%96%E8%B2%A8/%E5%AF%84%E8%B2%A8%E5%AE%89%E6%8E%92%EF%BC%9F" target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+</body>
+</html>
